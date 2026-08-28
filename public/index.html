@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+  
+</head>
+<body>
+    <div class="container">
+ <header>
+<h1>Painel de Alunos</h1>
+<p>demonstração de CRUD frontendbackend (Node.js) </p>
+<button onclick="window.print()" style="margin-top: 1rem; padding: 10px 20px; font-weight: bold; cursor: pointer;
+border-radius: 8px; border: none; background: white; color: var(--primary--color);">⬆️ Baixar PDF</button>
+ </header>
+
+ <main>
+<section class="form-section">
+    <h2>Novo Aluno</h2>
+    <form id="sluno-form">
+    <input type="hidden" id="aluno-id">
+
+    <div class="input-group">
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" required placeholder="Ex: João da silva">
+    </div>
+<div>
+    <div class="input-group">
+    <label for="email">E-mail</label>
+    <input type="email" id="email" required
+    placeholder="Ex: joao@email.com">
+</div>
+
+<div class="input-group">
+    <label for="curso">Curso</label>
+    <select id="curso" required>
+<option value="">Selecione um curso</option>
+<option value="Analise de sistema">Analise de sistema</option>
+   <option value="Engenharia de softwere">Engenharia de softwere</option>
+  
+   <option value="Ciencia da computação">Ciencia da computação</option>
+</select>
+</div>
+
+<div class="farm-action">
+<button type="button" class="btn-cancel"
+id="btn-cancel" style="display: none;">Cancelar Edição
+</button>
+<button type="submit" class="btn-save" id="btn-save">Salvar aluno</button>
+
+</div>
+</form>
+</section>
+
+<section class="list-section">
+<h2>Alunos Cadastrado</h2>
+<div class="table-container">
+<table>
+    <thead> <tr>
+        <th>ID</th>
+         <th>Nome</th>
+          <th>E-mail</th>
+           <th>Curso</th>
+            <th>Ações</th>
+ </tr>
+ <tbody id="alunos-tbody">
+    <!-- Alunos serão injetados aqui via javascript -->
+    
+
+
+
+
+
+
+    </tbody>
+</table>
+    </thead>
+</div>
+</section>
+</main>
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
